@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ARTemis · Crea prototipos de apps fácil</title>
+  <meta name="description" content="ARTemis es un programa gratuito para Windows que convierte tus imágenes en prototipos de apps con botones que funcionan.">
+  <link rel="icon" href="logo.png">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #0b0b0e; color: #ececf3; font: 16px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; }
+    a { color: #c4b5fd; }
+    .ancho { max-width: 980px; margin: 0 auto; padding: 0 22px; }
+    header { padding: 22px 0; }
+    header .ancho { display: flex; align-items: center; gap: 12px; }
+    header img { width: 38px; height: 38px; border-radius: 10px; }
+    header b { font-size: 20px; }
+    header b span, h1 span { background: linear-gradient(135deg, #8b5cf6, #ec4899); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    header nav { margin-left: auto; display: flex; gap: 18px; font-size: 14px; }
+    header nav a { color: #a0a0b2; text-decoration: none; }
+    header nav a:hover { color: #fff; }
+    .portada { text-align: center; padding: 70px 0 60px; }
+    h1 { font-size: clamp(34px, 6vw, 56px); line-height: 1.1; margin: 0 0 18px; }
+    .portada p { color: #a0a0b2; font-size: 19px; max-width: 640px; margin: 0 auto 32px; }
+    .boton { display: inline-flex; align-items: center; gap: 10px; padding: 14px 26px; border-radius: 12px; background: linear-gradient(135deg, #8b5cf6, #ec4899); color: #fff; font-weight: 700; text-decoration: none; box-shadow: 0 8px 30px rgba(139,92,246,.35); }
+    .boton:hover { filter: brightness(1.1); }
+    .nota { color: #6c6c7d; font-size: 13px; margin-top: 14px; }
+    .cosas { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; padding: 30px 0 60px; }
+    .cosa { background: #17171d; border: 1px solid #2a2a35; border-radius: 16px; padding: 22px; }
+    .cosa .ico { font-size: 26px; }
+    .cosa h3 { margin: 8px 0 6px; font-size: 17px; }
+    .cosa p { margin: 0; color: #a0a0b2; font-size: 14.5px; }
+    .bloque { background: #17171d; border: 1px solid #2a2a35; border-radius: 16px; padding: 26px; margin-bottom: 60px; }
+    .bloque h2 { margin-top: 0; font-size: 22px; }
+    .bloque p, .bloque li { color: #a0a0b2; }
+    footer { border-top: 1px solid #2a2a35; padding: 26px 0 40px; color: #6c6c7d; font-size: 14px; }
+    footer .ancho { display: flex; gap: 18px; flex-wrap: wrap; }
+    footer span { margin-left: auto; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="ancho">
+      <img src="logo.png" alt="Logo de ARTemis">
+      <b>ART<span>emis</span></b>
+      <nav><a href="#que-es">Qué es</a><a href="#google">Cuenta de Google</a><a href="privacidad.html">Privacidad</a></nav>
+    </div>
+  </header>
+
+  <main class="ancho">
+    <section class="portada">
+      <h1>Convierte tus diseños en <span>apps que se pueden tocar</span></h1>
+      <p>ARTemis es un programa gratuito para Windows. Pones tus imágenes, dibujas botones encima y ya tienes un prototipo que se usa como una app de verdad.</p>
+      <a class="boton" href="https://github.com/xonnekkxd/artemis/releases/latest/download/ARTemis.zip">⬇ Descargar ARTemis para Windows</a>
+      <div class="nota">Gratis · Windows 10 y 11 · Descomprime el ZIP y abre ARTemis.exe</div>
+    </section>
+
+    <section class="cosas" id="que-es">
+      <div class="cosa"><div class="ico">🖼️</div><h3>Tus imágenes, en orden</h3><p>Agrega cientos de pantallas, arrástralas para cambiar el orden y quítalas cuando quieras.</p></div>
+      <div class="cosa"><div class="ico">👆</div><h3>Botones que funcionan</h3><p>Dibuja zonas invisibles o botones visibles que llevan a otra pantalla al tocarlos.</p></div>
+      <div class="cosa"><div class="ico">🎨</div><h3>Diseña como en Canva</h3><p>Textos, formas, imágenes, bordes, sombras y esquinas redondeadas para crear tus propias pantallas.</p></div>
+      <div class="cosa"><div class="ico">📱</div><h3>En cualquier dispositivo</h3><p>Mira tu prototipo en celular, tablet, laptop o monitor, y preséntalo a pantalla completa.</p></div>
+      <div class="cosa"><div class="ico">↩️</div><h3>Deshacer y rehacer</h3><p>¿Te equivocaste? Ctrl+Z y listo.</p></div>
+      <div class="cosa"><div class="ico">☁️</div><h3>Copias en tu Google Drive</h3><p>Entra con Google para guardar copias de tus proyectos y recuperarlas en cualquier PC.</p></div>
+    </section>
+
+    <section class="bloque" id="google">
+      <h2>¿Para qué usa ARTemis tu cuenta de Google?</h2>
+      <p>Iniciar sesión es <b>opcional</b>. Si entras con Google, ARTemis solo:</p>
+      <ul>
+        <li>Muestra tu <b>nombre, correo y foto</b> en el programa para que sepas con qué cuenta entraste.</li>
+        <li>Crea una carpeta <b>“ARTemis”</b> en tu Google Drive para guardar las copias de tus proyectos, y las vuelve a descargar cuando pides recuperarlas.</li>
+      </ul>
+      <p>ARTemis <b>solo puede ver los archivos que él mismo crea</b> en tu Drive; no puede ver ni tocar tus demás archivos. Tus datos no se envían a nadie más. Lee todos los detalles en la <a href="privacidad.html">política de privacidad</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="ancho">
+      <a href="privacidad.html">Política de privacidad</a>
+      <a href="https://github.com/xonnekkxd/artemis/releases">Versiones</a>
+      <span>© 2026 ARTemis</span>
+    </div>
+  </footer>
+</body>
+</html>
