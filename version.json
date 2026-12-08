@@ -1,5 +1,5 @@
 {
-  "version": "4.1.0",
+  "version": "4.1.1",
   "zip": "https://github.com/xonnekkxd/artemis/releases/latest/download/ARTemis.zip",
-  "notas": "Tus proyectos: pantalla de bienvenida, crea varios proyectos y se guardan aparte (ya no se pierden al actualizar). Copias de Google Drive se abren como proyecto nuevo. Elige varias diapositivas con Ctrl, Shift o un recuadro."
+  "notas": "Intro animada al abrir. La barra de la presentación ya no tapa: está arriba a la derecha y aparece al llevar el ratón arriba. Si al entrar con Google no diste permiso para Drive, ahora te explica qué casilla marcar."
 }
