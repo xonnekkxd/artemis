@@ -1,5 +1,6 @@
 {
-  "version": "4.1.1",
-  "zip": "https://github.com/xonnekkxd/artemis/releases/latest/download/ARTemis.zip",
-  "notas": "Intro animada al abrir. La barra de la presentación ya no tapa: está arriba a la derecha y aparece al llevar el ratón arriba. Si al entrar con Google no diste permiso para Drive, ahora te explica qué casilla marcar."
+    "version":  "5.3.0",
+    "zip":  "https://github.com/xonnekkxd/artemis/releases/latest/download/ARTemis.zip",
+    "sha256":  "268863a5740c70f215ad2e3569227ac3edde9b43509902d0d2b7620b8f669bc8",
+    "notas":  "Movimiento mágico, animaciones de texto, fondos animados, GIF animado, kit de marca, modo presentador con control desde el celular, historial de versiones y 9 plantillas nuevas. Además, ARTemis ahora es más seguro."
 }
